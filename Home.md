@@ -4,4 +4,4 @@ Sovellus koostuu web-sivustosta, joka näyttää sähkön tuntihinnat seuraavaan
 
 Tavoitteena on luoda ennustemalli pidemmän aikavälin sähkön hinnan arviointiin. Sivuston palvelin tallentaa keräämänsä tiedot **SQL**-pohjaiseen tietokantapalvelimeen. Sivusto toteutetaan **MVC**-mallin mukaisesti **Node.js**-palvelimen avulla. Palvelimen hintatietojen perusteella kodin sähkölaitteita voidaan ohjata **Rasberry Pi** -mikrokontrollerin avulla. 
 
-![Arkkitehtuuri kuva/kaavio](https://github.com/Vicky-Lind/SmartHome-my-own/blob/main/docs/Images/kaavio.drawio.png)
+![Arkkitehtuuri kuva/kaavio](https://github.com/Vicky-Lind/SmartHome-my-own/blob/main/docs/Pictures/kaavio.drawio.png)
